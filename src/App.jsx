@@ -1,12 +1,21 @@
 import './App.css'
+import Dashboard from './Components/DashBoard/DashBoard'
+import Navbar from './Components/NavBar/NavBar'
 import Sidebar from './Components/SideBar/SideBar'
 
 function App() {
 
   return (
-    <>
-      <Sidebar></Sidebar>
-    </>
+    <div className='flex min-h-screen'>
+
+      <Sidebar />
+
+      <div className='flex-1'>
+        <Navbar></Navbar>
+        <Dashboard></Dashboard>
+      </div>
+
+    </div>
   )
 }
 
