@@ -1,6 +1,7 @@
 import './App.css'
 import Dashboard from './Components/DashBoard/DashBoard'
 import Navbar from './Components/NavBar/NavBar'
+import RevenueChart from './Components/RevenueChart/RevenueChart'
 import Sidebar from './Components/SideBar/SideBar'
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
       <div className='flex-1'>
         <Navbar></Navbar>
         <Dashboard></Dashboard>
+        <RevenueChart></RevenueChart>
       </div>
 
     </div>
